@@ -59,7 +59,7 @@ HELLO_FROM_ADDR = "hello@greenvalleycontractors.com"
 # main line for now).
 DEFAULT_COMPANY = {
     "name": "Green Valley Contractors, Inc.",
-    "address": "5121 Highland Center Rd\nBrookville, IN 47012",
+    "address": "219 High St, Suite 335\nHamilton, OH 45011",
     "phone": os.environ.get("GVC_COMPANY_PHONE", "(513) 912-2235"),
     "email": "hello@greenvalleycontractors.com",
     "website": "www.greenvalleycontractors.com",
