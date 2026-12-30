@@ -2348,6 +2348,7 @@ def ui_estimate_run(req: EstimateRunRequest, request: Request) -> dict:
                 # and he re-ran it (13 retries Sep 8–11 2026, each one a revision).
                 _qa_detail = activity_detail.summarize("estimate", req.data, wb, mode=_est_mode)
                 _qa_detail.pop("target", None)
+                _qa_detail.pop("qa_summary", None)  # passed below; same crash as target
                 activity.log_event(
                     "estimate.qa",
                     actor=user_email,
